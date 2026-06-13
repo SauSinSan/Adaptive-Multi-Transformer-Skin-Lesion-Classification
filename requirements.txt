@@ -1,0 +1,12 @@
+torch
+torchvision
+timm
+numpy
+matplotlib
+seaborn
+scikit-learn
+Pillow
+tqdm
+kagglehub
+jupyter
+ipykernel

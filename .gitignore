@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# PyTorch model files
+*.pth
+*.pt
+*.ckpt
+
+# Kaggle
+kaggle.json
+
+# Mac/Windows temporary files
+*.tmp
+*.bak
+
+# Cache
+.pytest_cache/
+.cache/
